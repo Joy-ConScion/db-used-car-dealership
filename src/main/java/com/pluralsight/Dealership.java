@@ -16,8 +16,15 @@ public class Dealership {
         this.inventory = new ArrayList<>();
     }
 
+
+    public String getName(){
+        return name;
+    }
+
+
     public List<Vehicle> getAllVehicles(){
         return null; /*Return later*/
     }
+
 
 }

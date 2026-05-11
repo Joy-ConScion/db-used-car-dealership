@@ -2,7 +2,12 @@ package com.pluralsight;
 
 public class UserInterface {
 
-    dealership :Dealership;
+    private Dealership Dealership;
+
+    public void display() {
+
+    }
+
 
     public void runApp() {
         boolean runApp = true;
